@@ -1,7 +1,7 @@
 url: https://juice-shop.herokuapp.com/
-status: up
+status: degraded
 code: 200
-responseTime: 392
-lastUpdated: 2026-12-02T17:59:59.049Z
+responseTime: 16516
+lastUpdated: 2026-12-03T21:59:17.522Z
 startTime: 2026-11-03T20:27:44.481Z
 generator: Upptime <https://github.com/upptime/upptime>
