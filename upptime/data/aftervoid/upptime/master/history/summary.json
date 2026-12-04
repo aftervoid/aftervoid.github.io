@@ -5,11 +5,11 @@
     "icon": "https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg",
     "slug": "parsa-website",
     "status": "up",
-    "uptime": "94.95%",
+    "uptime": "94.96%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "89.51%",
-    "uptimeYear": "94.95%",
+    "uptimeYear": "94.96%",
     "time": 172,
     "timeDay": 161,
     "timeWeek": 161,
@@ -71,11 +71,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/juice-shop.herokuapp.com.ico",
     "slug": "owasp-orange-juice-shop",
     "status": "degraded",
-    "uptime": "66.27%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "81.35%",
-    "uptimeMonth": "66.48%",
-    "uptimeYear": "66.27%",
+    "uptime": "66.02%",
+    "uptimeDay": "88.61%",
+    "uptimeWeek": "79.72%",
+    "uptimeMonth": "66.60%",
+    "uptimeYear": "66.02%",
     "time": 3236,
     "timeDay": 16516,
     "timeWeek": 4490,
@@ -97,7 +97,8 @@
       "2026-11-15": 144,
       "2026-12-02": 1080,
       "2026-12-01": 800,
-      "2026-12-03": 0
+      "2026-12-04": 43,
+      "2026-12-03": 121
     }
   }
 ]
