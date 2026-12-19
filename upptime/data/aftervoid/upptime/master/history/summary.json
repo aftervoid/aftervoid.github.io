@@ -28,16 +28,16 @@
     "url": "https://api.github.com/",
     "icon": "https://icons.duckduckgo.com/ip3/api.github.com.ico",
     "slug": "github-api",
-    "status": "up",
+    "status": "down",
     "uptime": "97.66%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "95.76%",
     "uptimeMonth": "96.53%",
     "uptimeYear": "97.66%",
     "time": 74,
-    "timeDay": 145,
-    "timeWeek": 92,
-    "timeMonth": 84,
+    "timeDay": 96,
+    "timeWeek": 88,
+    "timeMonth": 82,
     "timeYear": 74,
     "dailyMinutesDown": {
       "2026-11-05": 189,
@@ -48,7 +48,8 @@
       "2026-12-08": 254,
       "2026-12-07": 539,
       "2026-12-09": 300,
-      "2026-12-17": 427
+      "2026-12-17": 427,
+      "2026-12-19": 0
     }
   },
   {
@@ -74,17 +75,17 @@
     "url": "https://juice-shop.herokuapp.com/",
     "icon": "https://icons.duckduckgo.com/ip3/juice-shop.herokuapp.com.ico",
     "slug": "owasp-orange-juice-shop",
-    "status": "degraded",
-    "uptime": "65.20%",
-    "uptimeDay": "25.45%",
-    "uptimeWeek": "60.16%",
-    "uptimeMonth": "77.17%",
-    "uptimeYear": "65.20%",
-    "time": 2545,
-    "timeDay": 2974,
-    "timeWeek": 2089,
-    "timeMonth": 2144,
-    "timeYear": 2545,
+    "status": "up",
+    "uptime": "65.02%",
+    "uptimeDay": "14.16%",
+    "uptimeWeek": "58.37%",
+    "uptimeMonth": "76.76%",
+    "uptimeYear": "65.02%",
+    "time": 2510,
+    "timeDay": 2977,
+    "timeWeek": 1990,
+    "timeMonth": 2094,
+    "timeYear": 2510,
     "dailyMinutesDown": {
       "2026-11-07": 1106,
       "2026-11-06": 1440,
@@ -113,7 +114,7 @@
       "2026-12-17": 479,
       "2026-12-16": 309,
       "2026-12-18": 957,
-      "2026-12-19": 283
+      "2026-12-19": 464
     }
   }
 ]
