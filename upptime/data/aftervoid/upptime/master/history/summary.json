@@ -75,17 +75,17 @@
     "url": "https://juice-shop.herokuapp.com/",
     "icon": "https://icons.duckduckgo.com/ip3/juice-shop.herokuapp.com.ico",
     "slug": "owasp-orange-juice-shop",
-    "status": "degraded",
-    "uptime": "64.34%",
-    "uptimeDay": "64.11%",
+    "status": "up",
+    "uptime": "64.21%",
+    "uptimeDay": "59.53%",
     "uptimeWeek": "53.75%",
-    "uptimeMonth": "73.53%",
-    "uptimeYear": "64.34%",
-    "time": 2581,
-    "timeDay": 2945,
-    "timeWeek": 2419,
-    "timeMonth": 2264,
-    "timeYear": 2581,
+    "uptimeMonth": "73.23%",
+    "uptimeYear": "64.21%",
+    "time": 2549,
+    "timeDay": 2996,
+    "timeWeek": 2317,
+    "timeMonth": 2218,
+    "timeYear": 2549,
     "dailyMinutesDown": {
       "2026-11-07": 1106,
       "2026-11-06": 1440,
@@ -116,7 +116,7 @@
       "2026-12-18": 957,
       "2026-12-19": 1063,
       "2026-12-20": 516,
-      "2026-12-21": 298
+      "2026-12-21": 429
     }
   }
 ]
